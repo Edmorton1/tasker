@@ -15,7 +15,7 @@ exec zsh
 
 ```zsh
 tasker                # Справка
-tasker new TASK-123   # Создать tasks/EUTP-123 рядом со скриптом
+tasker new TASK-123   # Создать задачу и перейти в tasks/TASK-123/
 tasker open TASK-123  # Перейти в созданный каталог
 ```
 

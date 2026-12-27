@@ -9,7 +9,7 @@ tasker() {
         ''|-h|--help)
             cat <<'HELP'
   tasker            Show help
-  tasker new ID     Create a task from a template
+  tasker new ID     Create a task and enter its directory
   tasker open ID    Change to the task directory
 HELP
             return ;;
@@ -57,6 +57,7 @@ HELP
         fi
     }
     printf 'Task %s created.\n' "$id"
+    builtin cd -- "$dest"
 }
 
 _tasker() {
